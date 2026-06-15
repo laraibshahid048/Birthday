@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>16-06-2026 ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Caveat:wght@500;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background: linear-gradient(135deg, #fff7f2, #f3ede7, #f7dede);
+color:#5a443d;
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+/* soft grain overlay */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background-image:url("https://www.transparenttextures.com/patterns/soft-wallpaper.png");
+opacity:.18;
+pointer-events:none;
+}
+
+/* floating sparkles */
+.sparkle{
+position:fixed;
+font-size:16px;
+pointer-events:none;
+animation:float 10s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+from{transform:translateY(100vh) rotate(0deg);}
+to{transform:translateY(-120vh) rotate(180deg); opacity:0;}
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero h1{
+font-size:3.6rem;
+line-height:1.3;
+font-weight:300;
+letter-spacing:1px;
+color:#6b4f45;
+}
+
+.hero h1::after{
+content:"";
+display:block;
+width:120px;
+height:2px;
+background:linear-gradient(to right,#d9b8a7,#c9c3e6);
+margin:25px auto 0;
+border-radius:5px;
+opacity:.7;
+}
+
+/* SECTION */
+.section{
+padding:100px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+/* CAPTION */
+.caption{
+text-align:center;
+font-size:18px;
+color:#8a6b63;
+margin-top:-40px;
+font-weight:300;
+}
+
+/* NOTES */
+.notes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+margin-top:40px;
+}
+
+.note{
+background:rgba(255,255,255,.85);
+padding:25px;
+border-radius:18px;
+box-shadow:0 12px 30px rgba(0,0,0,.06);
+font-family:'Caveat',cursive;
+font-size:28px;
+text-align:center;
+transition:.3s ease;
+}
+
+.note:hover{
+transform:scale(1.05);
+}
+
+/* LETTER */
+.letter{
+background:rgba(255,255,255,.88);
+padding:55px;
+border-radius:28px;
+box-shadow:0 25px 60px rgba(0,0,0,.08);
+line-height:1.9;
+font-size:18px;
+position:relative;
+backdrop-filter:blur(8px);
+}
+
+.letter h2{
+font-family:'Caveat',cursive;
+font-size:42px;
+margin-bottom:20px;
+color:#c97c7c;
+}
+
+/* URDU TEXT */
+.urdu{
+font-family:'Noto Nastaliq Urdu', serif;
+font-size:22px;
+line-height:2.4;
+margin:20px 0;
+color:#3f2f2a;
+}
+
+/* FINAL CARD */
+.final-card{
+text-align:center;
+padding:140px 20px;
+}
+
+.final-card h2{
+font-size:3.5rem;
+font-weight:300;
+color:#6b4f45;
+}
+
+.final-card p{
+font-size:18px;
+opacity:.8;
+}
+
+.signature{
+font-family:'Caveat',cursive;
+font-size:55px;
+margin-top:40px;
+color:#c97c7c;
+}
+
+</style>
+</head>
+
+<body>
+
+<script>
+
+const icons=["✨","🌸","💖","🌷","🪽"];
+
+setInterval(()=>{
+
+let s=document.createElement("div");
+s.className="sparkle";
+s.innerHTML=icons[Math.floor(Math.random()*icons.length)];
+
+s.style.left=Math.random()*100+"vw";
+s.style.fontSize=(12+Math.random()*18)+"px";
+
+document.body.appendChild(s);
+
+setTimeout(()=>{ s.remove(); },10000);
+
+},450);
+
+</script>
+
+<section class="hero">
+<h1>
+for someone<br>
+who accidentally became<br>
+one of my favorite people ♡
+</h1>
+</section>
+
+<section class="section">
+
+<div class="caption">
+I hateee you btw :) 
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="notes">
+<div class="note">you are loved ♡</div>
+<div class="note">you matter more than you know :)</div>
+<div class="note">thank you for existing!✨</div>
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="letter">
+
+<h2>Dearest Zaakia ♡</h2>
+
+To the most beautiful soul I call my "achii dost"! May all the happiness of this world find you even in the darkest of storms, and Allah's mercy be with you whatever situation you may be in!❤️
+
+<p class="urdu">
+تمہارا نصیب اتنا پیارا ہو کہ آسمان رشک کرے، اور وہ تمام دعائیں قبول ہوں جن کے بارے میں تمہارے علاوہ کوئی نہیں جانتا۔ جتنا خلوص تمہارے دل میں ہے، تمہیں اس کا بہترین اجر ملے، اور تم اپنے وجود کے ہر ذرّے پر ہمیشہ فخر محسوس کرو۔
+    ..تمہیں وہ ہدایت ملے جس کے بعد کوئی گمراہی نہ ہو، اور وہ تمام لوگ اور چیزیں جو تمہیں عزیز ہیں، تمہارے لیے آزمائش کا سبب نہ بنیں۔ آنے والا ہر سال تمہیں حقیقی مقصدِ حیات سے جوڑے رکھے، اور اللہ ہر قدم پر تمہارا حامی و ناصر ہو
+
+دونوں جہانوں کی کامیابیاں، خوشیاں اور سکون تمہیں عطا ہوں، اور تمہاری یادداشت کے 
+ کسی کونے میں ہمیشہ میرا نام بھی قائم رہے۔
+آمین
+
+!تمہاری دوستی، خلوص، اور مجھے سمجھنے اور کبھی نہ چھوڑ کر جانے کے لیے بہت شکریہ!
+</p>
+
+You remind me of the fact:
+    <p class="urdu">
+        ہماری زندگی میں آنے والے اچھے لوگ بھی رزق کی مانند ہوتے ہیں، اور رزق ہمیشہ نصیب سے ملتا ہے۔ 
+
+<br><br>
+Once I wrote for you:
+    <p class="urdu">
+        
+<div class="poetry">
+    <span>تمہاری یاد ہے تو بزمِ تنہائی میں ہم</span><br>
+    <span>خود کو ہی مکمل سا کچھ تصور کرتے ہیں</span><br>
+    <span>تم لاکھ بے وفا سہی پر حقیقت یہ ہے</span><br>
+    <span>تم ہو تو زندگی میں سبھی رنگ ملتے ہیں</span>
+</div>
+        
+Sugar-coated lg rhay hain na words? AI se nahi dil se likhay maine.. And it's okay, aaj k din chaltaa hai :) Although I  know you hardly digest it, so I will pray for your stomach as well.
+    Issi liye balance krne k liye kch reality checks aap k liye:
+    
+    You know what I love about you the most? Your authenticity!
+    Fake nahi ho tum, hnn bewafaa, mannerless, khudgharzzz aur 2 no. zaroor ho aur woh toh hamesha rho gi.. 
+    Lekin kyaa krun ab, guzaraa toh krnaa hai na? (But you know I actually appreciate that :), but I justttt hateee youuu sometimes)..
+   And I have heartily accepted this 22 years old lady as my "Bhttt Achii Dost" with all of her goodness and bewafaiyaan particularly:)
+    but ek cheez jisska mujhe yaqeen hai k nahi badlay gi, woh hai hmari dostiii!!
+    and yes I love you for that! And I feel blessed to have a friend like you :)!!
+    Bhttt achii ho tumm aur meri dostt ho bss yehi kaafi hai aur sharff hai tmharay liye k mein chahun bhi toh tmhain kabhi chhor nahi skti!!
+   Lotsss of prayersss for you to succeed at every step!! Khushhh rho hameshaaa, aabaad rho!!❤️<br><br>
+
+</div>
+
+</section>
+
+<section class="final-card">
+
+<h2>Happy Birthday ♡</h2>
+
+<p>Ms Zaakia Sultan Butt</p>
+
+<div class="signature">
+Yours truly,<br>
+Laraib Shahid
+</div>
+
+</section>
+
+</body>
+</html>
